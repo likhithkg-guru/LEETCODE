@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/likhithkg-guru/LEETCODE/tree/master/0128-longest-consecutive-sequence) |
 | [0217-contains-duplicate](https://github.com/likhithkg-guru/LEETCODE/tree/master/0217-contains-duplicate) |
+| [0641-design-circular-deque](https://github.com/likhithkg-guru/LEETCODE/tree/master/0641-design-circular-deque) |
 | [1441-build-an-array-with-stack-operations](https://github.com/likhithkg-guru/LEETCODE/tree/master/1441-build-an-array-with-stack-operations) |
 ## Stack
 |  |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/likhithkg-guru/LEETCODE/tree/master/0173-binary-search-tree-iterator) |
+| [0641-design-circular-deque](https://github.com/likhithkg-guru/LEETCODE/tree/master/0641-design-circular-deque) |
 ## Iterator
 |  |
 | ------- |
@@ -71,4 +73,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/likhithkg-guru/LEETCODE/tree/master/0128-longest-consecutive-sequence) |
+## Linked List
+|  |
+| ------- |
+| [0641-design-circular-deque](https://github.com/likhithkg-guru/LEETCODE/tree/master/0641-design-circular-deque) |
+## Queue
+|  |
+| ------- |
+| [0641-design-circular-deque](https://github.com/likhithkg-guru/LEETCODE/tree/master/0641-design-circular-deque) |
 <!---LeetCode Topics End-->
