@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0622-design-circular-queue](https://github.com/likhithkg-guru/LEETCODE/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/likhithkg-guru/LEETCODE/tree/master/0641-design-circular-deque) |
 | [1441-build-an-array-with-stack-operations](https://github.com/likhithkg-guru/LEETCODE/tree/master/1441-build-an-array-with-stack-operations) |
+| [2295-replace-elements-in-an-array](https://github.com/likhithkg-guru/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
 ## Stack
 |  |
 | ------- |
@@ -23,11 +24,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1441-build-an-array-with-stack-operations](https://github.com/likhithkg-guru/LEETCODE/tree/master/1441-build-an-array-with-stack-operations) |
+| [2295-replace-elements-in-an-array](https://github.com/likhithkg-guru/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
 ## Hash Table
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/likhithkg-guru/LEETCODE/tree/master/0128-longest-consecutive-sequence) |
 | [0217-contains-duplicate](https://github.com/likhithkg-guru/LEETCODE/tree/master/0217-contains-duplicate) |
+| [2295-replace-elements-in-an-array](https://github.com/likhithkg-guru/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
 ## Sorting
 |  |
 | ------- |
