@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/likhithkg-guru/LEETCODE/tree/master/1021-remove-outermost-parentheses) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/likhithkg-guru/LEETCODE/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [1844-replace-all-digits-with-characters](https://github.com/likhithkg-guru/LEETCODE/tree/master/1844-replace-all-digits-with-characters) |
 ## Bracket Sequences
 |  |
 | ------- |
