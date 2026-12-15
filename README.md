@@ -41,11 +41,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0101-symmetric-tree](https://github.com/likhithkg-guru/LEETCODE/tree/master/0101-symmetric-tree) |
 | [0173-binary-search-tree-iterator](https://github.com/likhithkg-guru/LEETCODE/tree/master/0173-binary-search-tree-iterator) |
 | [0897-increasing-order-search-tree](https://github.com/likhithkg-guru/LEETCODE/tree/master/0897-increasing-order-search-tree) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0101-symmetric-tree](https://github.com/likhithkg-guru/LEETCODE/tree/master/0101-symmetric-tree) |
 | [0897-increasing-order-search-tree](https://github.com/likhithkg-guru/LEETCODE/tree/master/0897-increasing-order-search-tree) |
 ## Binary Search Tree
 |  |
@@ -55,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Tree
 |  |
 | ------- |
+| [0101-symmetric-tree](https://github.com/likhithkg-guru/LEETCODE/tree/master/0101-symmetric-tree) |
 | [0173-binary-search-tree-iterator](https://github.com/likhithkg-guru/LEETCODE/tree/master/0173-binary-search-tree-iterator) |
 | [0897-increasing-order-search-tree](https://github.com/likhithkg-guru/LEETCODE/tree/master/0897-increasing-order-search-tree) |
 ## Design
@@ -111,4 +114,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1670-design-front-middle-back-queue](https://github.com/likhithkg-guru/LEETCODE/tree/master/1670-design-front-middle-back-queue) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0101-symmetric-tree](https://github.com/likhithkg-guru/LEETCODE/tree/master/0101-symmetric-tree) |
 <!---LeetCode Topics End-->
