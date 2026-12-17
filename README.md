@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/likhithkg-guru/LEETCODE/tree/master/0002-add-two-numbers) |
 | [0622-design-circular-queue](https://github.com/likhithkg-guru/LEETCODE/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/likhithkg-guru/LEETCODE/tree/master/0641-design-circular-deque) |
 | [1670-design-front-middle-back-queue](https://github.com/likhithkg-guru/LEETCODE/tree/master/1670-design-front-middle-back-queue) |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/likhithkg-guru/LEETCODE/tree/master/0002-add-two-numbers) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/likhithkg-guru/LEETCODE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Greedy
 |  |
@@ -118,4 +120,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/likhithkg-guru/LEETCODE/tree/master/0101-symmetric-tree) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/likhithkg-guru/LEETCODE/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
