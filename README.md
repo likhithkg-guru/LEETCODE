@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1670-design-front-middle-back-queue](https://github.com/likhithkg-guru/LEETCODE/tree/master/1670-design-front-middle-back-queue) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/likhithkg-guru/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2295-replace-elements-in-an-array](https://github.com/likhithkg-guru/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
+| [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/likhithkg-guru/LEETCODE/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/likhithkg-guru/LEETCODE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Stack
 |  |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0622-design-circular-queue](https://github.com/likhithkg-guru/LEETCODE/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/likhithkg-guru/LEETCODE/tree/master/0641-design-circular-deque) |
 | [1670-design-front-middle-back-queue](https://github.com/likhithkg-guru/LEETCODE/tree/master/1670-design-front-middle-back-queue) |
+| [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/likhithkg-guru/LEETCODE/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 ## Math
 |  |
 | ------- |
@@ -130,4 +132,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/likhithkg-guru/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+## Bit Manipulation
+|  |
+| ------- |
+| [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/likhithkg-guru/LEETCODE/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
+## Sliding Window
+|  |
+| ------- |
+| [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/likhithkg-guru/LEETCODE/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
+## Prefix Sum
+|  |
+| ------- |
+| [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/likhithkg-guru/LEETCODE/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 <!---LeetCode Topics End-->
