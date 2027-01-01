@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/likhithkg-guru/LEETCODE/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1844-replace-all-digits-with-characters](https://github.com/likhithkg-guru/LEETCODE/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/likhithkg-guru/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2697-lexicographically-smallest-palindrome](https://github.com/likhithkg-guru/LEETCODE/tree/master/2697-lexicographically-smallest-palindrome) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [2697-lexicographically-smallest-palindrome](https://github.com/likhithkg-guru/LEETCODE/tree/master/2697-lexicographically-smallest-palindrome) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/likhithkg-guru/LEETCODE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Doubly-Linked List
 |  |
@@ -138,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/likhithkg-guru/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/likhithkg-guru/LEETCODE/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
+| [2697-lexicographically-smallest-palindrome](https://github.com/likhithkg-guru/LEETCODE/tree/master/2697-lexicographically-smallest-palindrome) |
 | [3132-find-the-integer-added-to-array-ii](https://github.com/likhithkg-guru/LEETCODE/tree/master/3132-find-the-integer-added-to-array-ii) |
 ## Bit Manipulation
 |  |
