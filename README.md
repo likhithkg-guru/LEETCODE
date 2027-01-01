@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/likhithkg-guru/LEETCODE/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/likhithkg-guru/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2697-lexicographically-smallest-palindrome](https://github.com/likhithkg-guru/LEETCODE/tree/master/2697-lexicographically-smallest-palindrome) |
+| [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/likhithkg-guru/LEETCODE/tree/master/3750-minimum-number-of-flips-to-reverse-binary-string) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/likhithkg-guru/LEETCODE/tree/master/0002-add-two-numbers) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/likhithkg-guru/LEETCODE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/likhithkg-guru/LEETCODE/tree/master/3750-minimum-number-of-flips-to-reverse-binary-string) |
 ## Greedy
 |  |
 | ------- |
@@ -142,10 +144,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/likhithkg-guru/LEETCODE/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2697-lexicographically-smallest-palindrome](https://github.com/likhithkg-guru/LEETCODE/tree/master/2697-lexicographically-smallest-palindrome) |
 | [3132-find-the-integer-added-to-array-ii](https://github.com/likhithkg-guru/LEETCODE/tree/master/3132-find-the-integer-added-to-array-ii) |
+| [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/likhithkg-guru/LEETCODE/tree/master/3750-minimum-number-of-flips-to-reverse-binary-string) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/likhithkg-guru/LEETCODE/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
+| [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/likhithkg-guru/LEETCODE/tree/master/3750-minimum-number-of-flips-to-reverse-binary-string) |
 ## Sliding Window
 |  |
 | ------- |
