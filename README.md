@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1670-design-front-middle-back-queue](https://github.com/likhithkg-guru/LEETCODE/tree/master/1670-design-front-middle-back-queue) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/likhithkg-guru/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2295-replace-elements-in-an-array](https://github.com/likhithkg-guru/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
+| [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/likhithkg-guru/LEETCODE/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/likhithkg-guru/LEETCODE/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/likhithkg-guru/LEETCODE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Stack
@@ -35,10 +36,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/likhithkg-guru/LEETCODE/tree/master/0128-longest-consecutive-sequence) |
 | [0217-contains-duplicate](https://github.com/likhithkg-guru/LEETCODE/tree/master/0217-contains-duplicate) |
 | [2295-replace-elements-in-an-array](https://github.com/likhithkg-guru/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
+| [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/likhithkg-guru/LEETCODE/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 ## Sorting
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/likhithkg-guru/LEETCODE/tree/master/0217-contains-duplicate) |
+| [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/likhithkg-guru/LEETCODE/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/likhithkg-guru/LEETCODE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Tree
 |  |
@@ -132,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/likhithkg-guru/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/likhithkg-guru/LEETCODE/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 ## Bit Manipulation
 |  |
 | ------- |
