@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/likhithkg-guru/LEETCODE/tree/master/0173-binary-search-tree-iterator) |
+| [0278-first-bad-version](https://github.com/likhithkg-guru/LEETCODE/tree/master/0278-first-bad-version) |
 | [0897-increasing-order-search-tree](https://github.com/likhithkg-guru/LEETCODE/tree/master/0897-increasing-order-search-tree) |
 ## Binary Tree
 |  |
@@ -162,4 +163,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3132-find-the-integer-added-to-array-ii](https://github.com/likhithkg-guru/LEETCODE/tree/master/3132-find-the-integer-added-to-array-ii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/likhithkg-guru/LEETCODE/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
