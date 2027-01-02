@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/likhithkg-guru/LEETCODE/tree/master/0217-contains-duplicate) |
 | [0622-design-circular-queue](https://github.com/likhithkg-guru/LEETCODE/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/likhithkg-guru/LEETCODE/tree/master/0641-design-circular-deque) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/likhithkg-guru/LEETCODE/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1441-build-an-array-with-stack-operations](https://github.com/likhithkg-guru/LEETCODE/tree/master/1441-build-an-array-with-stack-operations) |
 | [1670-design-front-middle-back-queue](https://github.com/likhithkg-guru/LEETCODE/tree/master/1670-design-front-middle-back-queue) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/likhithkg-guru/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -36,12 +37,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/likhithkg-guru/LEETCODE/tree/master/0128-longest-consecutive-sequence) |
 | [0217-contains-duplicate](https://github.com/likhithkg-guru/LEETCODE/tree/master/0217-contains-duplicate) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/likhithkg-guru/LEETCODE/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2295-replace-elements-in-an-array](https://github.com/likhithkg-guru/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/likhithkg-guru/LEETCODE/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 ## Sorting
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/likhithkg-guru/LEETCODE/tree/master/0217-contains-duplicate) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/likhithkg-guru/LEETCODE/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/likhithkg-guru/LEETCODE/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [3132-find-the-integer-added-to-array-ii](https://github.com/likhithkg-guru/LEETCODE/tree/master/3132-find-the-integer-added-to-array-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/likhithkg-guru/LEETCODE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -62,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0173-binary-search-tree-iterator](https://github.com/likhithkg-guru/LEETCODE/tree/master/0173-binary-search-tree-iterator) |
 | [0278-first-bad-version](https://github.com/likhithkg-guru/LEETCODE/tree/master/0278-first-bad-version) |
 | [0897-increasing-order-search-tree](https://github.com/likhithkg-guru/LEETCODE/tree/master/0897-increasing-order-search-tree) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/likhithkg-guru/LEETCODE/tree/master/1346-check-if-n-and-its-double-exist) |
 ## Binary Tree
 |  |
 | ------- |
@@ -141,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [1346-check-if-n-and-its-double-exist](https://github.com/likhithkg-guru/LEETCODE/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/likhithkg-guru/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/likhithkg-guru/LEETCODE/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2697-lexicographically-smallest-palindrome](https://github.com/likhithkg-guru/LEETCODE/tree/master/2697-lexicographically-smallest-palindrome) |
